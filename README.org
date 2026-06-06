@@ -1,0 +1,8 @@
+* About
+_Myutils_ is a rewrite of GNU Coreutils. This serves as a way to learn rather than an actual replacement or alternative to the actual coreutils due to only implementing basic features. Names are the same as their coreutils counterparts prefixed by "my".
+
+** Requirements
+Must be using a Linux system, using GNU Guix installed.
+
+** How to install
+WIP
