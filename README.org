@@ -2,7 +2,11 @@
 _Myutils_ is a rewrite of GNU Coreutils. This serves as a way to learn rather than an actual replacement or alternative to the actual coreutils due to only implementing basic features. Names are the same as their coreutils counterparts prefixed by "my".
 
 ** Requirements
-Must be using a Linux system, using GNU Guix installed.
+Must be using a Linux system, using GNU Guix installed. If you wish to not use Guix, you only need GCC and Make installed. Guix allows reproducible builds to ensure that all dependencies are present.
 
 ** How to install
-WIP
+If using Guix, make 'build.sh' executable (chmod +x) and run the script to build the binaries. You can also enter a Guix shell (and use time-machine on channels.scm for more reproducibility) if you wish to manually run make as is done without Guix within the container for compiling.
+
+If not using Guix, simply run make will compile all utilities. Alternatively you can run "make bin/x" where x is a specific utility to only compile that.
+
+Running "make clean" will remove build artifacts, regardless of Guix usage.
